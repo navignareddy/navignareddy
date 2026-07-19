@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,12,1&height=280&section=header&text=Navigna%20Reddy%20Gangumalla&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20AI-RAN%20R%26D%20Intern%20at%20Nokia%20%7C%20B.S.%20CS%2C%20Math%20and%20Business%20Minor%20at%20ASU&descAlignY=60&descSize=18" width="100%"/>
+
+![Navigna Reddy Gangumalla](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,12,1&height=280&section=header&text=Navigna%20Reddy%20Gangumalla&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20AI-RAN%20R%26D%20Intern%20at%20Nokia%20%7C%20B.S.%20CS%2C%20Math%20and%20Business%20Minor%20at%20ASU&descAlignY=60&descSize=18)
+
 </div>
 
 <div align="center">
@@ -171,7 +173,9 @@ Tech Stack: Java, Spring Boot, Redis, PostgreSQL, Docker, AWS
 ## GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=navignareddy&theme=react-dark&bg_color=20232a&hide_border=true" width="100%"/>
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=navignareddy&theme=react-dark&bg_color=20232a&hide_border=true)
+
 </div>
 
 ---
@@ -224,5 +228,7 @@ Tech Stack: Java, Spring Boot, Redis, PostgreSQL, Docker, AWS
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub contribution activity"/>
+
+![GitHub Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
+
 </div>
