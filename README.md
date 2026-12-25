@@ -17,9 +17,14 @@ Records an AI agent's run, replays it exactly, and finds the step that caused a 
 
 <a href="https://navignareddy.github.io/agent-flight-recorder/"><img src="assets/agent-flight-recorder.png" width="100%" alt="Agent Flight Recorder showing a failed support-agent run: its seven steps, the reply that wrongly promised a refund, and the check that failed"></a>
 
+### [Anvil](https://github.com/navignareddy/anvil)
+
+A key-value store that stays consistent when servers fail, using Raft consensus. Go and gRPC. **[Try the live demo](https://navignareddy.github.io/anvil/)**, no install needed.
+
+<a href="https://navignareddy.github.io/anvil/"><img src="assets/anvil.png" width="100%" alt="Anvil's console after the leading server was killed: server N5 has taken over, four of five servers are still connected, and writes go on"></a>
+
 - **[PatientConnect360](https://github.com/mrudulaeluri/PatientConnect360)**: a patient portal for home health care, built by a capstone team where I was Scrum Master and a full-stack developer. React, Express, PostgreSQL.
 - **GPU Inference Router**: serves language and vision models through one gateway that batches requests across GPUs. Rust, C++, CUDA.
-- **Anvil**: a key-value store that stays consistent when servers fail, using Raft consensus. Go, gRPC.
 - **Pyre**: a language model server with continuous batching and paged attention memory. PyTorch, Triton.
 
 ## Experience
