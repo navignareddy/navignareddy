@@ -11,6 +11,12 @@ I graduated from Arizona State University in December 2026 with a B.S. in Comput
 
 ## Projects
 
+### [GPU Inference Router](https://github.com/navignareddy/gpu-inference-router)
+
+Serves chat and photo models across several GPUs, and finishes every request even when a GPU dies. On two T4 GPUs it is 16 times faster than serving one request at a time. Python and PyTorch. **[Watch a recorded GPU crash](https://navignareddy.github.io/gpu-inference-router/ui/live.html?log=replays/gpu-crash.jsonl)**, no install needed.
+
+<a href="https://navignareddy.github.io/gpu-inference-router/ui/live.html?log=replays/gpu-crash.jsonl"><img src="assets/gpu-inference-router.png" width="100%" alt="GPU Inference Router just after GPU 0 was shut down: GPU 0 is empty, and GPU 1 is running all the chats, with its memory blocks colored by priority"></a>
+
 ### [Agent Flight Recorder](https://github.com/navignareddy/agent-flight-recorder)
 
 Records an AI agent's run, replays it exactly, and finds the step that caused a failure. Python and React. **[Try the live demo](https://navignareddy.github.io/agent-flight-recorder/)**, no install needed.
@@ -24,7 +30,6 @@ A key-value store that stays consistent when servers fail, using Raft consensus.
 <a href="https://navignareddy.github.io/anvil/"><img src="assets/anvil.png" width="100%" alt="Anvil's console after the leading server was killed: server N5 has taken over, four of five servers are still connected, and writes go on"></a>
 
 - **[PatientConnect360](https://github.com/mrudulaeluri/PatientConnect360)**: a patient portal for home health care, built by a capstone team where I was Scrum Master and a full-stack developer. React, Express, PostgreSQL.
-- **GPU Inference Router**: serves language and vision models through one gateway that batches requests across GPUs. Rust, C++, CUDA.
 - **Pyre**: a language model server with continuous batching and paged attention memory. PyTorch, Triton.
 
 ## Experience
